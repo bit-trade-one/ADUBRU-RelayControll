@@ -59,7 +59,7 @@ MultipleConnectionsファルダ内の、ドキュメントに従いファーム�
 ## 製品仕様
 
 基本仕様  
-【アプリ対応OS】Windows7, Windows8.1, Windows10 搭載のDOS/Vパソコン  
+【アプリ対応OS】Windows7, Windows8.1, Windows10, Windows11 搭載のDOS/Vパソコン  
 　（サンプルアプリを動かすには .NET Framework4.0が必要）  
 【対応機種】USBポートを標準で持ちパソコン本体メーカーが上記対応OS上でのUSBポートの動作を保証している機種。  
 (一部対応しない機種があります）NEC PC-9800、PC-9821シリーズには対応しておりません。  
